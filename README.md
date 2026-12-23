@@ -11,13 +11,8 @@ Building small websites, web tools and web app prototypes for small businesses.
 ## Live demos
 
 - **Beshot** — a daily "best shot" photo app prototype (photo / 3-second video, friends, reactions): https://beshot.pages.dev/
-- **Coconala services (Japan)** — AI chatbot/automation prototypes: https://coconala.com/services/4599434
 
 ## How I work
 
 - Message-based communication, smartphone-friendly workflow
 - AI tools are used for prototyping; every deliverable is checked and finalized by me
-
-## Contact
-
-- Coconala: https://coconala.com/services/4599434
